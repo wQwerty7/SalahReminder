@@ -49,27 +49,9 @@ You can change the keybinds in **Options → Controls → Key Binds → Salah Re
 3. Put the Salah Reminder jar for your Minecraft version in your `mods` folder.
 4. Start the game and press **P**.
 
-This project currently builds separate jars for Minecraft **1.21.11** and **26.2**.
-
-## Build it yourself
-
-Use JDK 21 for Minecraft 1.21.11:
-
-```bat
-gradlew.bat build12111
-```
-
-Use JDK 25 for Minecraft 26.2:
-
-```bat
-gradlew.bat build262
-```
-
-The finished jars will be in each version’s `build/libs` folder.
-
 ## Support
 
-Need help, found a bug, or have an idea?
+It's for 1.21.11 currently and if you need help, found a bug, or have an idea?
 
 Join the support server: https://discord.gg/k4EpN7S8cF
 
